@@ -1,1 +1,2 @@
-[![Tokscale Stats](https://tokscale.ai/api/embed/yayoinoyume/svg?sort=cost&color=purple&graph=1&tokens=full&cost=compact)](https://tokscale.ai/u/yayoinoyume)
+[![Tokens Stats](https://tokens.ci/api/embed/yayoinoyume/svg?template=graph&color=purple&tokens=full&cost=compact)](https://tokens.ci/u/yayoinoyume)
+[![Tokens Stats](https://tokens.ci/api/embed/yayoinoyume/svg?template=detailed&color=purple&tokens=full&cost=full)](https://tokens.ci/u/yayoinoyume)
